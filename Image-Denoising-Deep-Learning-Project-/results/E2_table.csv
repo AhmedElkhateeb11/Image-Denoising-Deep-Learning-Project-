@@ -1,0 +1,7 @@
+test_set,BSD68,Set12,params,ms/image
+noise,sigma=25,sigma=25,,
+method,,,,
+m2_rednet_s25,29.01 / 0.8271,30.08 / 0.8567,560513,10.8
+abl_rednet_res_s25,29.16 / 0.8305,30.34 / 0.8616,560513,574.7
+abl_rednet_res_ms_s25,29.18 / 0.8335,30.34 / 0.8625,511889,557.7
+m4_res_ms_cdae_blind,29.05 / 0.8258,30.12 / 0.8575,511889,549.6

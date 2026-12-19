@@ -1,0 +1,11 @@
+# datasets (downloaded by download_data.py)
+data/
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# resume checkpoints and archives (best.pt files ARE tracked)
+runs/*/last.pt
+*.zip
+# the presentation is kept out of the repo
+*.pptx

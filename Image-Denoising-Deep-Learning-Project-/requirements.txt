@@ -1,0 +1,9 @@
+torch>=2.3
+torchvision>=0.15
+numpy
+pillow
+scikit-image
+pyyaml
+pandas
+matplotlib
+bm3d          # classical baseline M0 (CPU only, no training)

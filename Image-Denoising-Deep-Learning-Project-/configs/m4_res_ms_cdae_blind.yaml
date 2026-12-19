@@ -1,0 +1,20 @@
+# M4 PROPOSED Res-MS-CDAE: M2 + residual + multi-scale + blind, sigma in [0, 55]
+name: m4_res_ms_cdae_blind
+model: res_ms_cdae
+model_args: {}
+noise:
+  mode: blind
+  sigma_min: 0
+  sigma_max: 55
+train:
+  epochs: 20
+  batch_size: 64
+  lr: 0.001
+  lr_step: 7             # halve the learning rate every 7 epochs
+  patch_size: 64
+  patches_per_epoch: 100000
+  val_sigma: 25          # validation always at sigma 25, so all runs are comparable
+  loss: mse
+  amp: true              # mixed precision on GPU
+  num_workers: 2
+  seed: 0

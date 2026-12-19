@@ -1,0 +1,19 @@
+# M3 DnCNN-17 (Zhang 2017), sigma = 25
+name: m3_dncnn_s25
+model: dncnn
+model_args: {}
+noise:
+  mode: fixed
+  sigma: 25
+train:
+  epochs: 20
+  batch_size: 64
+  lr: 0.001
+  lr_step: 7             # halve the learning rate every 7 epochs
+  patch_size: 64
+  patches_per_epoch: 100000
+  val_sigma: 25          # validation always at sigma 25, so all runs are comparable
+  loss: mse
+  amp: true              # mixed precision on GPU
+  num_workers: 2
+  seed: 0
